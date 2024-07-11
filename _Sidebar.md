@@ -1,5 +1,5 @@
 ### Header
-HOME[HOME](Home)
+1. [HOME](Home)
 ### Body
-INFO [INFO](Contact)
+2. [INFO](Contact)
 ### Footer
